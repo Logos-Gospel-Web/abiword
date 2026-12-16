@@ -1,0 +1,12 @@
+{
+  "files.eol": "\n",
+  "editor.tabSize": 4,
+  "files.associations": {
+    ".env*": "dotenv",
+  },
+  "editor.formatOnSave": false,
+  "search.exclude": {
+    ".vscode": true,
+  },
+  "files.trimTrailingWhitespace": true,
+}
